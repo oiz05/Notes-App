@@ -1,0 +1,15 @@
+{
+  "name": "notes-frontend",
+  "version": "1.0.0",
+  "description": "the frontend of the notes app built with fastapi",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "vite": "^8.0.14"
+  }
+}
